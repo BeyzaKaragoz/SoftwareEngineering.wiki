@@ -20,7 +20,7 @@ Our vision is to help students communicate with each other and with our graduate
 **Why we exist?** 
 Provide easy and fast communication
 **What do we do?** 
-provide information sharing
+Provide information sharing
 **Whom do we address?** 
 To students
 
