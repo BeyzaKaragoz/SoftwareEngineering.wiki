@@ -30,7 +30,7 @@ To students
  Students can communicate with this information.Students can create an announcement.In this site;share lecture notes, exam questions, social club events, seminar and conference announcements, offers the opportunity to review previous projects.Messaging system to ensure communication between users. 
 
 ## UML Use Case Diagram
-![](https://github.com/BeyzaKaragoz/SoftwareEngineering/blob/master/usekeys.png)
+![](https://github.com/BeyzaKaragoz/SoftwareEngineering/blob/master/user.png)
 
 ## UI Sketches
 ![Login Page/Register Page](https://github.com/BeyzaKaragoz/SoftwareEngineering/blob/master/IMG_6721.jpg)
