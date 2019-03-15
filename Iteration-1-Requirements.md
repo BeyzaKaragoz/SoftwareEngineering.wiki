@@ -25,7 +25,7 @@ provide information sharing
 To students
 
 ## Domain Analysis:
- Our website will be dealing with computer engineer students. Administor and users will be in our system. The admin on the website performs the membership of the registered user by checking the e-mail and password compliance and accuracy. Administor provides site layout. Controls the proper functioning of the site.
+ Our website will be dealing with engineering students. Administrator and users will be in our system. The administrator on the website performs the membership of the registered user by checking the e-mail and password compliance and accuracy. Administrator provides site layout. Controls the proper functioning of the site.
  We have two kinds of users; students studying and graduating.In order to use the site, they are required to become a member.Then they can create a profile of their own, for example, if a graduate student can add information about where he / she worked or where he had internship.
  Students can communicate with this information.Students can create an announcement.In this site;share lecture notes, exam questions, social club events, seminar and conference announcements, offers the opportunity to review previous projects.Messaging system to ensure communication between users. 
 
