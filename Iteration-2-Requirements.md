@@ -8,6 +8,7 @@
 * Vision Statement
 * Domain Analysis
 * UML Use Case Diagram
+* UML Diagram
 * UI Sketches
 * Key Use Cases
 * Architecture
